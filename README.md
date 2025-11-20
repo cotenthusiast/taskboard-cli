@@ -1,4 +1,4 @@
-# Taskboard CLI
+# Taskboard CLI v 1.0
 
 Simple command-line task manager built in Python.  
 Stores tasks in a JSON file and supports add, remove, list, filter, save, load, and clear operations.
